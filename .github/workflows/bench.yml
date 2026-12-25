@@ -38,6 +38,10 @@ jobs:
         with:
           clean: false
 
+      - name: Install Yarn
+        run: npm install --global yarn
+        working-directory: .
+
       - name: Setup
         uses: ./.github/actions/setup
 
