@@ -39,7 +39,7 @@ jobs:
           clean: false
 
       - name: Install Yarn
-        run: npm install --global yarn
+        run: command -v yarn || npm install --global yarn
         working-directory: .
 
       - name: Setup
