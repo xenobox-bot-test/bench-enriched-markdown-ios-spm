@@ -10,7 +10,7 @@ static const CGFloat kENRMTextTileHeight = 256;
 // Backgrounds can reach past the lines they belong to (a code block's padding below its last line):
 // a tile looks this far beyond its rect for the glyphs to draw, and an edit redraws from this far
 // above it.
-static const CGFloat kENRMTextTileOverdraw = 64;
+static const CGFloat kENRMTextTileOverdraw = 72;
 static void *kENRMCanvasBoundsContext = &kENRMCanvasBoundsContext;
 
 /// One tile of the text: draws the glyphs in its rect with the text view's layout manager, as the
